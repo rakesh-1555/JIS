@@ -71,6 +71,4 @@ src/
 - **Theme**: Colors and dark mode preferences are handled via Tailwind classes in `src/components/ThemeToggle.jsx` and `tailwind.config.cjs`.
 - **Data**: Currently, the dashboard uses static/dummy data. You can replace the data arrays in `DashboardMain.jsx` with API calls or state management logic.
 
-## License
 
-This project is open source and available under the [MIT License](LICENSE).
